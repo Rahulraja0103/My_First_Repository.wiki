@@ -1,0 +1,3 @@
+In Bitbucket there is an option to create the repository with private and public. By creating Private repository the files will be visible to only the persons with whom we want to share the code files. Whereas, with public repository the files will be shared with everyone, anyone can access the your code.
+
+Regarding the Capstone project the Customers/Clients want the project to be withing their Organization and there might be some copyright issues if the code repository is made public. Also for security reasons of the the Capstone project should be made private.
